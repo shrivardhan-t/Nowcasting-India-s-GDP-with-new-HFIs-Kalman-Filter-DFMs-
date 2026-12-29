@@ -1,0 +1,9 @@
+comparison,offset,rel_rmse,dm_stat,p_raw,p_holm,verdict
+final vs AR,0,0.466,-1.19,0.2515,1.0,no clear difference
+final vs core (pooled),0,0.842,-1.21,0.2434,1.0,no clear difference
+final vs DFM alone,0,1.055,0.24,0.8142,1.0,no clear difference
+final vs bridge alone,0,0.774,-1.09,0.2918,1.0,no clear difference
+final vs AR,55,0.477,-1.21,0.2427,1.0,no clear difference
+final vs core (pooled),55,0.866,-1.01,0.3256,1.0,no clear difference
+final vs DFM alone,55,1.155,0.62,0.5415,1.0,no clear difference
+final vs bridge alone,55,0.763,-1.25,0.2274,1.0,no clear difference

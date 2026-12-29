@@ -1,0 +1,17 @@
+Frozen at 2026-12-27T09:58:30+00:00 UTC
+
+PRE-REGISTERED PLAN (written before the block tests were run)
+Target: India GDP growth, year-on-year, linked old/new base series. Pseudo real time; GDP assumed published 60 days after quarter end.
+Model: dynamic factor model, 2 factors, estimated per target quarter; bridge regression of GDP growth on quarter-average factors.
+Core indicators: IIP, Core-8, manufacturing PMI, services PMI.
+Blocks added one at a time to the core:
+  digital   : UPI volume (de-trended), GST domestic, e-way bill count (de-trended)
+  physical  : Vahan registrations, DGCA domestic passengers, grid energy, major-port cargo tonnage, VIIRS nightlights
+  financial : non-food bank credit growth
+  agri      : rainfall departure, reservoir storage (year-on-year change)
+  external  : non-oil exports, core imports
+Not in any factor set: OECD CLI (revised and leading; benchmark only), repo rate (policy variable), NPP generation (duplicates grid energy).
+Test window: quarters ending 2023-06-30 onward. COVID quarters (2020-06-30 to 2021-06-30) excluded from the training regression.
+Comparisons: each block vs the core, and the full set vs the core, at quarter end and +55 days; core vs AR. Holm correction across all of them, alpha = 0.05.
+Sensitivity (reported alongside, never used to pick a winner): UPI and e-way bills without de-trending.
+No further specification changes until the live December-2026-quarter nowcast has been compared with the published GDP.

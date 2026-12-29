@@ -1,0 +1,3 @@
+logged_at_utc,asof,quarter_end,model,nowcast_yoy_pct,ar_benchmark_yoy_pct,n_train_quarters,series_months_visible,spec_hash
+2026-12-27T10:00:52+00:00,2026-12-27,2026-12-31,V2.1 GST-detrended | DFM2[core+digital],10.026,6.842,29,IIP_YoY:1/3;Core8_YoY:1/3;Mfg_PMI:2/3;Services_PMI:2/3;UPI_Vol:2/3;GST_Dom:1/3;EWB_Count:1/3,f79d5801
+2026-12-27T10:00:52+00:00,2026-12-27,2026-12-31,V2.1 GST-detrended | Bridge[core+digital],8.046,6.842,29,IIP_YoY:1/3;Core8_YoY:1/3;Mfg_PMI:2/3;Services_PMI:2/3;UPI_Vol:2/3;GST_Dom:1/3;EWB_Count:1/3,f79d5801
