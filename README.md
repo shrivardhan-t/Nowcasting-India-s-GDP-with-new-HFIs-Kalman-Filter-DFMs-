@@ -17,7 +17,7 @@ A pseudo-real-time test of whether monthly indicators, including digital and adm
 ## How to reproduce
 
 1. Open a notebook in Google Colab.
-2. Run once at the top: `!git clone https://github.com/[USER]/[REPO].git`, then `%cd [REPO]/notebooks`, then `import sys; sys.path.append("../src")`.
+2. Run once at the top: `!git clone https://github.com/shrivardhan-t/Nowcasting-India-s-GDP-with-new-HFIs-Kalman-Filter-DFMs-.git`
 3. Provide your own data workbook (see below) and set `PATH` in the notebook's first cell.
 4. Run the cells in order. Do not rerun the "freeze the plan" cell in notebook 04 once the plan is frozen.
 5. rename each nowcast file to nowcast.py when running 
